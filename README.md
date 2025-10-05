@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: 
 Desarrollador de Software (Mayormente Backend),<br>Planificador y Analista de Desarrollo de Software<br><br>En proceso de creación de Herramientas Digitales simples <br>para profesionales independientes o pequeñas empresas
 
 
